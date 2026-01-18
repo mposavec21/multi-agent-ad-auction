@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Results (generirani podaci)
+results/
+
+# OS / editor
+.vscode/
+.DS_Store
